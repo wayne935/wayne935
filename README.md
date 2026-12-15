@@ -16,6 +16,7 @@
 | Project | What it does | Tech | Proof it works |
 |---|---|---|---|
 | [**DeHallu**](https://github.com/wayne935/DeHallu) | Reduces LLM hallucination by locating the attention heads behind it (entropy-gradient scoring) and projecting out the hallucination direction at inference time; evaluated with and without RAG. | Python, PyTorch, TransformerLens, Hydra | Hydra configs for every experiment; dataset included (Llama-3.2-1B) |
+| [**PaperGraph**](https://github.com/wayne935/PaperGraph) | Turns scientific PDFs into a Neo4j citation graph and answers questions about it in natural language (GraphRAG: template Cypher first, LLM-generated Cypher as fallback). | Python, Neo4j, GROBID, Ollama (qwen3:8b), Docker | Ingested 3 papers end to end (64 citations for LoRA); offline tests for query templates |
 | [**Network-monitoring-system**](https://github.com/wayne935/Network-monitoring-system) | Detects attacks on public WiFi (fake routers and hotspots, DNS tampering, TLS interception, port scans) and alerts your phone. | Python, Suricata, ntfy, Docker | 56 automated tests |
 | [**Harness**](https://github.com/wayne935/Harness) | A local agent harness: one AI plans and checks work, another executes it, and a lesson playbook makes later tasks better. Includes a live dashboard. | Python, FastAPI, SQLite, MCP | 40 automated tests |
 
