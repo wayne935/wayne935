@@ -1,6 +1,11 @@
-# Hi, I'm Wayne 👋
+# 邱玟碩 Wayne Chiu 👋
 
-Student at National Central University (NCU, Taiwan) who builds practical software and AI tools, from Android apps and security monitors to LLM agents, and ships them with tests and documentation.
+**邱玟碩（Wayne Chiu）**，國立中央大學資訊管理學系學碩士五年一貫，現為碩士二年級，預計 2027 年夏天畢業。  
+**Wun-Shuo Chiu (Wayne)**, M.S. student in Information Management at National Central University (five-year B.S.–M.S. program), expected to graduate in summer 2027.
+
+- 🔬 **研究方向 / Research:** LLM 推理與可靠度（On-Policy Self-Distillation、GRPO）、RAG / GraphRAG
+- 🎯 **求職方向 / Looking for:** 2027 年研發替代役；希望在台北從事 AI 架構與部署、機器學習應用相關職務
+- 📫 **聯絡 / Contact:** [LinkedIn](https://www.linkedin.com/in/wayne-chiu-ncu)
 
 **Skills:** Python · TypeScript / React / Next.js · FastAPI · Kotlin / Android (Jetpack Compose) · SQL / SQLite · Docker · LLM applications (Gemini, Claude, RAG) · Data analysis & machine learning
 
@@ -27,7 +32,3 @@ Student at National Central University (NCU, Taiwan) who builds practical softwa
 - Portfolio and stock analysis dashboard (FastAPI + Next.js)
 - LLM hallucination research (mechanistic interpretability)
 - Paper knowledge graph and RAG question answering
-
----
-
-📫 Reach me through [GitHub](https://github.com/wayne935).
